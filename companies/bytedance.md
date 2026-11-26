@@ -2,12 +2,12 @@
 
 > 定位：国内 LLM 推理与 AI 编译器岗位最密集的互联网巨头，Seed、Data AML、火山方舟与 AI 芯片团队覆盖 vLLM/SGLang、CUDA 算子、KV Cache/PD 分离与 TVM/MLIR/XLA；2028 届可投的 Seed 与日常实习是首选。
 > 候选人画像：南京大学 CS 本科（2028-06 毕业），熟悉 vLLM / MLIR / CUDA
-> 调研时间：2026-11-17。数据来源：字节跳动校招官网实习列表（ByteIntern/日常实习/Seed/前沿技术），本次抓取 1087 条，按 JD 正文筛选三方向。
+> 调研时间：2026-11-26。数据来源：字节跳动校招官网实习列表（ByteIntern/日常实习/Seed/前沿技术），本次抓取 1090 条，按 JD 正文筛选三方向。
 > 本文件由 `data/*.json` 自动生成，请勿手改；如需更新，请修改数据并重新构建。
 
 ## 数据源与筛选口径
 - 官网：https://jobs.bytedance.com/campus/position
-- 筛选口径：字节跳动校招官网实习列表（ByteIntern/日常实习/Seed/前沿技术），本次抓取 1087 条，按 JD 正文筛选三方向。
+- 筛选口径：字节跳动校招官网实习列表（ByteIntern/日常实习/Seed/前沿技术），本次抓取 1090 条，按 JD 正文筛选三方向。
 
 ## 方向① LLM 推理优化
 

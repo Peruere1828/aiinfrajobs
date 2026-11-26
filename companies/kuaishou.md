@@ -11,7 +11,16 @@
 
 ## 方向① LLM 推理优化
 
-### 1. AIGC推理系统开发实习生 ★★★
+### 1. 大模型推理实习生-【电商】 ★★
+- 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/33487
+- Base：杭州 · 电商 · 大模型推理
+- 内容：建设高性能大模型推理引擎，做 KV Cache 管理、Batching/调度、PD 分离与推理 Pipeline，并按 TTFT/TPOT/TPS 优化算子融合、显存、通信与推理编译，落地 INT8/FP8/FP4 量化。
+- 技能要点：vLLM、SGLang、TensorRT、KV Cache、PD 分离、量化、C++
+- 学历：【本科】（JD 原文：计算机/软件相关专业，本科及以上学历）
+- 届别：JD 未限届别，本科可投；批次：日常实习
+- 备注：本科可投；官网实习职位页直接投递；Base 杭州。
+
+### 2. AIGC推理系统开发实习生 ★★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/29630
 - Base：北京 · AIGC 推理系统
 - 内容：参与 Diffusion 推理引擎核心模块开发，落地 Flash Attention、Fused Kernels、INT8/FP8 量化与剪枝蒸馏，并建设 AIGC 网关的高并发请求调度与模型服务化接口。
@@ -20,7 +29,7 @@
 - 届别：JD 未限届别；本科及以上可投；批次：日常实习
 - 备注：加分项：TensorRT/Triton Inference Server/cutlass、GPTQ/AWQ；JD 未写实习时长。
 
-### 2. Model Serving开发实习生 ★★★
+### 3. Model Serving开发实习生 ★★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/29629
 - Base：杭州 / 北京 · Model Serving（杭州）
 - 内容：研发大模型推理服务平台与弹性推理引擎，做 Serverless Model、GPU 池化、分布式 KV Cache、CUDA Graph 缓存与模型秒级启停，并建设离线批量推理与统一调度能力。
@@ -29,7 +38,7 @@
 - 届别：JD 未限届别；本科及以上在校生可投；批次：日常实习
 - 备注：Base 杭州；有 vLLM/SGLang/TensorRT-LLM 之一实际性能优化经验优先；JD 未写实习时长。
 
-### 3. 多元算力AI优化实习生 ★★
+### 4. 多元算力AI优化实习生 ★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/28861
 - Base：北京 / 上海 · 多元算力 AI 优化
 - 内容：做 AIGC 场景的硬件方案与性能优化：分析 LLM 大规模训练集群负载，优化主流 AIGC 模型推理侧性能，并结合 GPU 微架构、集合通信做加速。
@@ -38,7 +47,7 @@
 - 届别：JD 未限届别；本科及以上可投，实习 4 个月以上；批次：日常实习
 - 备注：训练与推理性能分析各占一部分；本科可投，适合有 CUDA/体系结构基础的候选人。
 
-### 4. 大模型推理框架研发实习生-【可灵AI专项】 ★★★
+### 5. 大模型推理框架研发实习生-【可灵AI专项】 ★★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/27530
 - Base：北京 · 可灵 AI · 大模型推理框架
 - 内容：面向可灵视频生成、多模态与语言大模型，研发低延迟高吞吐推理优化方案，复现高性能算子、量化、分布式并行推理等前沿工作，并参与服务化框架开发。
@@ -47,7 +56,7 @@
 - 届别：JD 未限届别，未写学历门槛，本科可投；批次：可灵
 - 备注：JD 加分项：CUDA 编程、分布式大模型并行推理；官网实习职位页直接投递。
 
-### 5. 容器云AI Infra实习生 ★★
+### 6. 容器云AI Infra实习生 ★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/23985
 - Base：杭州 · 容器云 AI Infra
 - 内容：面向分布式 LLM 推理系统做 GPU/RDMA 底层基础设施与稳定性优化，并基于 Kubernetes 做训练/推理资源调度与成本效率优化。
@@ -56,7 +65,7 @@
 - 届别：JD 未限届别；本科及以上可投；批次：日常实习
 - 备注：Base 杭州；JD 同时覆盖训练平台优化，投递时突出推理系统与云原生经历。
 
-### 6. 异构计算性能优化实习生 ★★
+### 7. 异构计算性能优化实习生 ★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/32408
 - Base：北京 · 异构计算性能优化
 - 内容：面向大模型训练、AIGC 与推荐业务做 GPU/AI 加速器选型与性能评测，建立异构硬件评测体系，并协同算法/系统团队做算子、显存与通信优化。
@@ -65,7 +74,7 @@
 - 届别：JD 未限届别；本科及以上可投；批次：日常实习
 - 备注：偏硬件选型与性能评测；JD 未写实习时长。
 
-### 7. 强化学习框架研发实习生-【可灵】 ★
+### 8. 强化学习框架研发实习生-【可灵】 ★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/32562
 - Base：上海 / 北京 · 可灵 AI · RL Infra
 - 内容：参与可灵 RL Infra 研发，面向多模态理解、图像/视频生成与生成理解统一模型，优化训练、推理、Rollout 与训推一致性链路，落地 Flow GRPO 等新范式。
@@ -74,7 +83,7 @@
 - 届别：JD 未限届别；本科及以上在读，实习 3 个月以上；批次：可灵
 - 备注：岗位以 RL 训练框架为主，含推理/Rollout 链路，不是纯推理优化；Base 上海。
 
-### 8. 推理优化实习生 ★
+### 9. 推理优化实习生 ★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/28999
 - Base：北京 · 推理服务编排
 - 内容：建设大模型服务编排框架，做多模型多版本并行服务、自动扩缩容、灰度发布与容器化部署，并优化多 GPU 卡/多节点流量调度与推理服务弹性。
@@ -83,7 +92,7 @@
 - 届别：JD 未限届别；本科及以上在校生可投；批次：日常实习
 - 备注：偏推理服务编排与平台工程，kernel 优化内容较少；JD 未写实习时长。
 
-### 9. 混合云AI推理研发实习生-【可灵AI】 ★★★
+### 10. 混合云AI推理研发实习生-【可灵AI】 ★★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/32504
 - Base：北京 · 可灵 AI · 混合云推理
 - 内容：建设全球化多云异构 AI 推理集群，研发多云算力接入与管理、专有云部署/模型授权，以及多国家多租户场景下的流量优先级调度与算力智能分配。
@@ -92,7 +101,7 @@
 - 届别：JD 明确 28 届及以后，2028-06 本科毕业完全匹配；实习 4 个月以上、每周 4 天以上；批次：可灵
 - 备注：本科可投且明确 2028 届，优先级最高一档；偏推理集群与调度平台，非 kernel 开发。
 
-### 10. 高性能GPU调度推理研发实习生-【可灵AI专项】 ★★
+### 11. 高性能GPU调度推理研发实习生-【可灵AI专项】 ★★
 - 官网链接：https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/30751
 - Base：北京 · 可灵 AI · GPU 调度推理
 - 内容：负责可灵在线推理服务的 GPU 资源利用，建设 GPU 利用率下钻指标、算力调度、虚拟化混部与模型推理执行流水线，支撑万卡级 GPU 算力平台。

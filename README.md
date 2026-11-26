@@ -3,7 +3,7 @@
 > **在线站点**：https://peruere1828.github.io/aiinfrajobs/
 > **候选人画像**：南京大学 CS 本科（2028-06 毕业），熟悉 vLLM / MLIR / CUDA
 > **方向优先级**：① LLM 推理优化 ＞ ② AI 编译器开发 ＞ ③ 世界模型 / VLA / VLM
-> **数据更新**：2026-11-17 12:13（岗位状态以官网为准）
+> **数据更新**：2026-11-26 22:17（岗位状态以官网为准）
 > **数据源**：各公司官网招聘站 / 官方 ATS。仓库只保留展示产物，抓取与审核工具在本地运行。
 
 ## 一、Top 推荐
@@ -14,7 +14,7 @@
 | 2 | **DeepSeek** | 高性能算子/通信/编译器工程师 | ①② | 未标注 | [打开](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/aed2a32c-189f-4338-b901-9b45d2b7edfd) |
 | 3 | **阶跃星辰** | Stepstar实习-大模型推理优化系统工程师 | ①② | 本科 | [打开](https://app.mokahr.com/campus-recruitment/step/141903#/job/ddfda00c-140a-4ada-be2b-51bd29b0bd46) |
 | 4 | **智谱** | GLM-开源算法工程师 | ① | 本科 | [打开](https://app.mokahr.com/campus-recruitment/zphz/148984#/job/027bb32d-e0b9-4783-8fee-7715dee28981) |
-| 5 | **英特尔** | Compiler Engineering Intern | ①② | 本科 | [打开](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Compiler-Engineering-Intern_JR0287941) |
+| 5 | **快手** | 大模型推理实习生-【电商】 | ① | 本科 | [打开](https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/job-info/33487) |
 | 6 | **英伟达** | GPU Compiler LLVM Backend Intern - 2027 | ② | 本科 | [打开](https://jobs.nvidia.com/careers/job/893397996034) |
 | 7 | **昆仑芯** | 芯片软件研发实习生 | ①② | 未标注 | [打开](https://kunlunxin1.zhiye.com/intern/detail?jobAdId=3571fc6b-4fb4-4af3-bb07-20c317bea4db) |
 | 8 | **商汤** | 大模型推理系统研发实习生 | ① | 本科 | [打开](https://hr-jobs.sensetime.com/edu/position/7660716510780066089/detail) |
@@ -25,12 +25,12 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 在招岗位 | 149 |
-| 本科可投（含未标注） | 149 |
-| 2028 届对口 / 不限 | 147 |
+| 在招岗位 | 147 |
+| 本科可投（含未标注） | 147 |
+| 2028 届对口 / 不限 | 145 |
 | 首推岗位 | 10 |
 | 覆盖公司 | 33 |
-| 全部条目（含跟踪 / 排除） | 271 |
+| 全部条目（含跟踪 / 排除） | 268 |
 
 ## 三、按方向速查
 
@@ -39,26 +39,26 @@
 推理框架、算子、KV Cache、PD 分离、量化、Serving
 
 - **阶跃星辰** · [Stepstar实习-大模型推理优化系统工程师](https://app.mokahr.com/campus-recruitment/step/141903#/job/ddfda00c-140a-4ada-be2b-51bd29b0bd46) — 北京 / 上海 · 本科 · 在校生 / 不限
-- **英特尔** · [Compiler Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Compiler-Engineering-Intern_JR0287941) — 上海 · 本科 · 在校生 / 不限
 - **昆仑芯** · [芯片软件研发实习生](https://kunlunxin1.zhiye.com/intern/detail?jobAdId=3571fc6b-4fb4-4af3-bb07-20c317bea4db) — 北京 / 上海 / 深圳 / 杭州 · 未标注 · 2027 届 / 2028 届
 - **DeepSeek** · [高性能算子/通信/编译器工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/aed2a32c-189f-4338-b901-9b45d2b7edfd) — 杭州 / 北京 · 未标注 · 在校生 / 不限
 - **寒武纪** · [大模型推理优化实习生](https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/5add1004-74c3-4a60-9e03-45314c56138e) — 北京 · 未标注 · 2028 届
 - **字节跳动** · [大模型训练/推理优化实习生-Seed大模型人才实习](https://jobs.bytedance.com/campus/position/7622925236257933573/detail) — 北京 / 上海 · 本科 · 2028 届
 - **智谱** · [GLM-开源算法工程师](https://app.mokahr.com/campus-recruitment/zphz/148984#/job/027bb32d-e0b9-4783-8fee-7715dee28981) — 北京 · 本科 · 在校生 / 不限
 - **腾讯** · [微信 跨平台大模型计算基础设施](https://join.qq.com/post.html?keyword=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%A1%E7%AE%97%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD&query=p_20) — 深圳总部 · 本科 · 在校生 / 不限
+- **商汤** · [大模型推理系统研发实习生](https://hr-jobs.sensetime.com/edu/position/7660716510780066089/detail) — 北京 / 上海 / 深圳 · 本科 · 在校生 / 不限
 
 ### ② AI 编译器开发
 
 MLIR / LLVM / TVM / XLA / Triton / 图优化
 
 - **阶跃星辰** · [Stepstar实习-大模型推理优化系统工程师](https://app.mokahr.com/campus-recruitment/step/141903#/job/ddfda00c-140a-4ada-be2b-51bd29b0bd46) — 北京 / 上海 · 本科 · 在校生 / 不限
-- **英特尔** · [Compiler Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Compiler-Engineering-Intern_JR0287941) — 上海 · 本科 · 在校生 / 不限
 - **昆仑芯** · [芯片软件研发实习生](https://kunlunxin1.zhiye.com/intern/detail?jobAdId=3571fc6b-4fb4-4af3-bb07-20c317bea4db) — 北京 / 上海 / 深圳 / 杭州 · 未标注 · 2027 届 / 2028 届
 - **DeepSeek** · [高性能算子/通信/编译器工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/aed2a32c-189f-4338-b901-9b45d2b7edfd) — 杭州 / 北京 · 未标注 · 在校生 / 不限
 - **腾讯** · [微信 跨平台大模型计算基础设施](https://join.qq.com/post.html?keyword=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%A1%E7%AE%97%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD&query=p_20) — 深圳总部 · 本科 · 在校生 / 不限
 - **英伟达** · [GPU Compiler LLVM Backend Intern - 2027](https://jobs.nvidia.com/careers/job/893397996034) — 上海 · 本科 · 在校生 / 不限
 - **MiniMax** · [大模型推理研发实习生-2027 届](https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7573258992060909867/detail) — 上海 / 北京 · 未标注 · 2027 届 / 2028 届
 - **京东** · [大模型高效推理与端云协同架构研发](https://campus.jd.com/#/details?id=8859) — 北京 · 本科 · 在校生 / 不限
+- **字节跳动** · [高性能推理工程实习生-Seed](https://jobs.bytedance.com/campus/position/7527656188890433800/detail) — 北京 · 本科 · 在校生 / 不限
 
 ### ③ 世界模型 / VLA / VLM
 
@@ -79,7 +79,7 @@ MLIR / LLVM / TVM / XLA / Triton / 图优化
 ### 互联网巨头
 
 - [字节跳动](companies/bytedance.html)（ByteDance）— 15 在招 / 15 本科可投
-- [快手](companies/kuaishou.html)（Kuaishou）— 13 在招 / 13 本科可投
+- [快手](companies/kuaishou.html)（Kuaishou）— 14 在招 / 14 本科可投
 - [阿里巴巴](companies/alibaba.html)（Alibaba）— 12 在招 / 12 本科可投
 - [京东](companies/jd.html)（JD.com）— 10 在招 / 10 本科可投
 - [腾讯](companies/tencent.html)（Tencent）— 9 在招 / 9 本科可投
@@ -95,7 +95,7 @@ MLIR / LLVM / TVM / XLA / Triton / 图优化
 ### AI 独角兽
 
 - [MiniMax](companies/minimax.html)（MiniMax）— 8 在招 / 8 本科可投
-- [DeepSeek](companies/deepseek.html)（深度求索）— 5 在招 / 5 本科可投
+- [DeepSeek](companies/deepseek.html)（深度求索）— 4 在招 / 4 本科可投
 - [智谱](companies/zhipu.html)（Zhipu AI）— 3 在招 / 3 本科可投
 - [月之暗面](companies/moonshot.html)（Moonshot AI）— 3 在招 / 3 本科可投
 - [阶跃星辰](companies/stepfun.html)（StepFun）— 2 在招 / 2 本科可投
@@ -122,7 +122,7 @@ MLIR / LLVM / TVM / XLA / Triton / 图优化
 - [英伟达](companies/nvidia.html)（NVIDIA）— 9 在招 / 9 本科可投
 - [微软](companies/microsoft.html)（Microsoft）— 3 在招 / 3 本科可投
 - [高通](companies/qualcomm.html)（Qualcomm）— 3 在招 / 3 本科可投
-- [英特尔](companies/intel.html)（Intel）— 2 在招 / 2 本科可投
+- [英特尔](companies/intel.html)（Intel）— 0 在招 / 0 本科可投
 
 
 ## 五、重要时间节点
